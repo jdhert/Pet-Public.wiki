@@ -4,14 +4,12 @@
 
 <ul>
 <li>
-    <a href="https://github.com/jdhert/Pet-Public/wiki/PETPUBLIC_WIKI#--pet-public-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%86%8C%EA%B0%9C%ED%95%A9%EB%8B%88%EB%8B%A4">
-        <h3 style="font-size: 5px; font-weight: bold;">🏠 개요</h3>
-    </a>
+<h3 style="font-size: 5px; font-weight: bold;">🏠 개요</h3>
 </li>
       <ul>
          <li><span style="text-decoration: none;">❤ 웰컴페이지</span></li>
          <li><span style="text-decoration: none;">🧡 회원가입 / 로그인</span></li>
-         <li><span style="text-decoration: none;">💛 검색 / 인기게시글</span></li>
+         <li><span style="text-decoration: none;">[💛 마이페이지](https://github.com/jdhert/Pet-Public/wiki/PETPUBLIC_WIKI#-02-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)</span></li>
          <li><span style="text-decoration: none;">💚 제목</span></li>
          <li><span style="text-decoration: none;">💙 제목</span></li>
          <li><span style="text-decoration: none;">💜 제목</span></li>
