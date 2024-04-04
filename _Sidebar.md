@@ -1,5 +1,6 @@
 <center>
  <h1>🐶 PetPublic 🐶</h1>
+<h6>한줄 소개 여기</h6>
 </center>
 
 <ul>
