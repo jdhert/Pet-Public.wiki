@@ -1,6 +1,6 @@
 <div align="center"><h1>🐶 PETPUBLIC 🐶<br>(한줄소개)</h1></div>
 
-[💛 마이페이지](https://github.com/jdhert/Pet-Public/wiki/PETPUBLIC_WIKI#-02-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
+💛[마이페이지](https://github.com/jdhert/Pet-Public/wiki/PETPUBLIC_WIKI#-02-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 <ul>
 <li>
