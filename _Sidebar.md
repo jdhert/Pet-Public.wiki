@@ -1,4 +1,4 @@
-<div align="center"># 🐶 PetPublic 🐶<br>(한줄소개)</div>
+<div align="center"><h1>🐶 PetPublic 🐶<br>(한줄소개)</h1></div>
 
 
 <ul>
