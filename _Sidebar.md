@@ -1,21 +1,24 @@
-## 🐶 PetPublic 🐶 
-<ul>
-   <li><a href="#">개요</li>
-   <li><a href="#">주요 기능</li>
-      <ul>
-         <li><a href="#">❤ 웰컴페이지</li>
-         <li><a href="#">🧡 회원가입 및 로그인</li>
-         <li><a href="#">🧡 펫스타그램</li>
-         <li><a href="#">💛 Q&A게시판</li>
-         <li><a href="#">💚 ACTIVITY</li>
-         <li><a href="#">💙 MYPAGE</li>
-         <li><a href="#">💜 DIARY</li>
-         <li><a href="#">🖤 </li>
-         <li><a href="#">🖤 </li>
-         <li><a href="#">🖤 </li>
-         <li><a href="#">🤎 비밀번호변경 및 회원탈퇴 기능</li>
-         <li><a href="#">🖤 </li>
-         <li><a href="#">🤍</li>
+<center>
+ <h1>🐶 PetPublic 🐶</h1>
+</center>
 
+<ul>
+   <li><h3 style="font-size: 5px; font-weight: bold;">🏠 개요</h3></li>
+   <li><h3 style="font-size: 5px; font-weight: bold;">📌 주요 기능</h3></li>
+      <ul>
+         <li><span style="text-decoration: none;">❤ 웰컴페이지</span></li>
+         <li><span style="text-decoration: none;">🧡 회원가입 / 로그인</span></li>
+         <li><span style="text-decoration: none;">💛 검색 / 인기게시글</span></li>
+         <li><span style="text-decoration: none;">💚 제목</span></li>
+         <li><span style="text-decoration: none;">💙 제목</span></li>
+         <li><span style="text-decoration: none;">💜 제목</span></li>
+         <li><span style="text-decoration: none;">🤎 여기</span></li>
+         <li><span style="text-decoration: none;">🖤 여기</span></li>
+         <li><span style="text-decoration: none;">🤍 여기</span></li>
+         <li><span style="text-decoration: none;">💖 여기</span></li>
       </ul>
+   <li><h3 style="font-size: 5px; font-weight: bold;">📝 기술 스택</h3></li>
+   <li><h3 style="font-size: 5px; font-weight: bold;">💁‍♀️ 이슈 사항</h3></li>
+
 </ul>
+
