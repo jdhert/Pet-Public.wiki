@@ -1,7 +1,5 @@
-<center>
- <h1>🐶 PetPublic 🐶</h1>
-<h6>한줄 소개 여기</h6>
-</center>
+# 🐶 PetPublic 🐶<br><div align="center">(한줄소개)</div>
+
 
 <ul>
    <li><h3 style="font-size: 5px; font-weight: bold;">🏠 개요</h3></li>
