@@ -10,7 +10,7 @@
     * 💚 [ACTIVITY](https://github.com/jdhert/Pet-Public/wiki/04-ACTIVITY#-04-activity)
     * 💙 [마이페이지](https://github.com/jdhert/Pet-Public/wiki/05-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80#-05-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
     * 💜 [다이어리](https://github.com/jdhert/Pet-Public/wiki/06-%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC#-06-%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC)
-    * 🤎 [마이피드](https://github.com/jdhert/Pet-Public/wiki/06-%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC#-06-%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC)
+    * 🤎 [마이피드](https://github.com/jdhert/Pet-Public/wiki/07-%EB%A7%88%EC%9D%B4%ED%94%BC%EB%93%9C#-07-%EB%A7%88%EC%9D%B4%ED%94%BC%EB%93%9C)
     * 🤍 [댓글/대댓글 & 좋아요](https://github.com/jdhert/Pet-Public/wiki/08-%EB%8C%93%EA%B8%80-%EB%8C%80%EB%8C%93%EA%B8%80-&-%EC%A2%8B%EC%95%84%EC%9A%94#-08-%EB%8C%93%EA%B8%80%EB%8C%80%EB%8C%93%EA%B8%80--%EC%A2%8B%EC%95%84%EC%9A%94)
     * 🖤 [비밀번호 변경, 탈퇴](https://github.com/jdhert/Pet-Public/wiki/09-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD,-%ED%83%88%ED%87%B4#-09-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD-%ED%83%88%ED%87%B4)
 * 📝 [기술 스택]()
