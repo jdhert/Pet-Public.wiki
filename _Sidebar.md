@@ -16,5 +16,7 @@
     * 💔 [비밀번호 변경, 탈퇴](https://github.com/jdhert/Pet-Public/wiki/10-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD,-%ED%83%88%ED%87%B4#-10-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD-%ED%83%88%ED%87%B4)
 * 📝 [기술 스택]()
 * 💁‍♀️ [이슈 사항]()
+* 👨‍👩‍👦‍👦 [회의록](https://github.com/jdhert/Pet-Public/wiki/11.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 
 
